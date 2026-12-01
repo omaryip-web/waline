@@ -5,5 +5,5 @@ compatibility_date = "2026-09-30"
 [[d1_databases]]
 binding = "DB"
 database_name = "waline"
-database_id = "83ec9ba3-61c4-4689-8d9f-f53a59ead0b7"
+database_id = "2a8c6bf2-9bb8-4d0d-bd75-fb6639da5efe"
 migrations_dir = "node_modules/@waline/worker/migrations"
